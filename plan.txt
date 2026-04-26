@@ -1,0 +1,35 @@
+Стэк
+	Next js, TypeScript, Tailwind CSS
+	Nest js, TypeScript, Prisma ORM, PostgreSQL
+	Apollo + GraphQL
+Auth + roles
+
+Feature-Based Modular Architecture
+src
+	app (pages nextjs)
+	features
+		profile
+			components
+			services (api)
+			hooks
+			types
+			graphql
+		auth
+			components
+			services (api)
+			hooks
+			types
+			graphql
+		dashboard
+			components
+			services (api)
+			hooks
+			types
+			graphql
+	shared
+		ui 
+		hooks 
+		types 
+		utils 
+		config 
+		constants 
